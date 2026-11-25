@@ -13,9 +13,9 @@ class Matrix < Formula
   # `url` and `sha256` are rewritten by .github/workflows/release.yml against
   # the npm tarball after each publish. Until the first release job rewrites
   # this staging copy, the placeholder sha256 is intentionally non-installable.
-  url "https://registry.npmjs.org/@finnaai/matrix/-/matrix-0.3.22.tgz"
-  sha256 "661309097b1985b68cd8a84cfc6c5990adca9f65864ade69c49f20fb765f76a8"
-  version "0.3.22"
+  url "https://registry.npmjs.org/@finnaai/matrix/-/matrix-0.3.23.tgz"
+  sha256 "887e5ddee0755db812f8129ea0128b2ba34c9716d9b1b2fd2fbd554e3c0905a8"
+  version "0.3.23"
 
   license "AGPL-3.0-or-later"
 
